@@ -1,0 +1,321 @@
+/* 1111 */
+:root {
+  --Primary-Brand: #4d5ae5;
+  --primary-title: #2e2f42;
+  --primary-text: #434455;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 15px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: var(--primary-text);
+}
+
+
+ul {
+  list-style-type: none;
+}
+
+
+h2,
+h3{
+    color: var(--primary-title);
+}
+
+p {
+ color: var(--primary-text);
+}
+
+a {
+  font-family: inherit;
+  padding: 0;
+  text-decoration: none;
+  color:var(--primary-title)
+}
+
+button {
+  font-family: inherit;
+}
+
+address{
+  font-style: normal;
+}
+
+
+
+.container {
+  
+  width: 1128px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* end1111 */
+
+/* header */
+.header {
+}
+.logo-link {
+  font-family: "Raleway" , sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--primary-title);
+  
+}
+
+.accent {
+  font-family: "Raleway" , sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--Primary-Brand);
+}
+
+.nav-link {
+   
+}
+
+.nav-list {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 1.5;
+        letter-spacing: 0.02em;
+        
+        
+}
+
+.nav-list-item {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  
+}
+
+.nav-list-item:hover,
+.nav-list-item:focus
+{
+color: #404bbf;
+}
+
+
+.address-link {
+
+}
+
+.address-list {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.address-list-item {
+  font-weight: 400;
+  font-size: 16px;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+color: #434455;
+}
+
+.address-list-item:hover,   
+.address-list-item:focus         {
+  color: #404bbf;
+}
+/* header */
+
+/* hero-section */
+
+.hero-section {
+  background-color: var(--primary-title);
+  color: #ffffff;
+}
+
+.hero-title {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.07;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.hero-button {
+  font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+  background-color: var(--Primary-Brand);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.hero-button:hover,
+.hero-button:focus {
+  background-color: #404bbf;
+}
+
+/* hero-section */
+
+/* Our Features */
+.features {
+}
+
+.features-title {
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 1.1;
+        letter-spacing: 0.02em;
+        text-align: center;
+}
+
+.features-list {
+}
+
+.features-list-item {
+}
+
+.features-list-title{
+
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: left;
+}
+
+.features-list-text{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: left;
+}
+
+/* End OF */
+
+/* Team */
+.team {
+  background-color: #f4f4fd;
+}
+
+.team-title {
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 1.11;
+        letter-spacing: 0.02em;
+        text-align: center;
+}
+
+.team-list {
+}
+
+.team-list-item {
+  background-color: #ffffff;
+}
+
+.team-card-title{
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 1.2;
+        letter-spacing: 0.02em;
+        text-align: center;
+        color: var(--primary-title);
+
+}
+
+.team-card-text{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+}
+
+/* End Team */
+
+/* portfolio */
+.portfolio {
+}
+
+.portfolio-title {
+
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 1.11;
+        letter-spacing: 0.02em;
+        text-align: center;
+}
+
+
+.portfolio-list {
+}
+
+.portfolio-list-item {
+
+}
+.portfolio-list-title{
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-align: left;
+}
+
+.portfolio-list-text{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: left;
+}
+/* End Portfolio */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+  background-color: var(--primary-title);
+  
+}
+
+.footer-logo-link{
+    font-family: Raleway;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 1.17;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+  color: #f4f4fd
+}
+
+.footer-text{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  color: #f4f4fd
+}
+
+
