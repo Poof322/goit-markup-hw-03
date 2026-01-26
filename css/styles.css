@@ -5,27 +5,46 @@
   --primary-text: #434455;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   font-family: "Roboto", sans-serif;
   margin: 15px;
-  box-sizing: border-box;
   background-color: #ffffff;
   color: var(--primary-text);
 }
 
+.img{
+   display: block;
+   max-width: 100%;
+}
 
 ul {
   list-style-type: none;
+  margin: 0;
 }
 
+h1 {
+  margin: 0
+  ;
+}
 
 h2,
-h3{
+h3,
+h4,
+h5,
+h6 {
     color: var(--primary-title);
+    margin: 0;
 }
 
 p {
  color: var(--primary-text);
+ margin: 0;
 }
 
 a {
@@ -43,7 +62,9 @@ address{
   font-style: normal;
 }
 
-
+.section{
+  padding: 120px 0;
+}
 
 .container {
   
@@ -56,7 +77,10 @@ address{
 
 /* header */
 .header {
+  border-bottom: 1px solid #E7E9FC;
 }
+
+
 .logo-link {
   font-family: "Raleway" , sans-serif;
   font-weight: 700;
@@ -79,7 +103,7 @@ address{
 }
 
 .nav-link {
-   
+ 
 }
 
 .nav-list {
@@ -88,6 +112,7 @@ address{
         line-height: 1.5;
         letter-spacing: 0.02em;
         
+       
         
 }
 
@@ -115,6 +140,7 @@ color: #404bbf;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
+  display: flex;
 }
 
 .address-list-item {
@@ -155,6 +181,7 @@ color: #434455;
   background-color: var(--Primary-Brand);
   color: #ffffff;
   cursor: pointer;
+  
 }
 
 .hero-button:hover,
@@ -176,7 +203,22 @@ color: #434455;
         text-align: center;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
 .features-list {
+  display: flex;
+  gap: 24px ;
 }
 
 .features-list-item {
@@ -204,6 +246,7 @@ color: #434455;
 /* Team */
 .team {
   background-color: #f4f4fd;
+  
 }
 
 .team-title {
@@ -212,31 +255,44 @@ color: #434455;
         line-height: 1.11;
         letter-spacing: 0.02em;
         text-align: center;
+        margin-bottom: 72px;
 }
 
 .team-list {
+  display: flex;
+  gap: 24px;
+  
 }
 
 .team-list-item {
   background-color: #ffffff;
+  width: 264px;
+  height: 380px;
+  
 }
 
 .team-card-title{
+  
         font-weight: 500;
         font-size: 20px;
         line-height: 1.2;
         letter-spacing: 0.02em;
         text-align: center;
         color: var(--primary-title);
+        padding-top: 32px;
+        margin-bottom: 8px;
 
 }
 
 .team-card-text{
+
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
     text-align: center;
+    padding-bottom: 32px;
+    
 
 }
 
@@ -244,6 +300,7 @@ color: #434455;
 
 /* portfolio */
 .portfolio {
+
 }
 
 .portfolio-title {
@@ -253,21 +310,28 @@ color: #434455;
         line-height: 1.11;
         letter-spacing: 0.02em;
         text-align: center;
+        margin-bottom: 72px;
 }
 
 
 .portfolio-list {
+  display: flex;
+  gap: 24px;
 }
 
 .portfolio-list-item {
+  border: 1px solid #E7E9FC;
 
 }
+
+
 .portfolio-list-title{
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
     text-align: left;
+    padding: 32px 0 8px 16px;
 }
 
 .portfolio-list-text{
@@ -276,6 +340,8 @@ color: #434455;
     line-height: 1.5;
     letter-spacing: 0.02em;
     text-align: left;
+    padding-bottom: 32px;
+    padding-left: 16px;
 }
 /* End Portfolio */
 
