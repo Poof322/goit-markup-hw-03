@@ -67,7 +67,7 @@ address {
 }
 
 .container {
-  width: 1128px;
+  max-width: 1148px;
   margin: 0 auto;
   padding: 0 15px;
 
@@ -175,15 +175,16 @@ address {
 
 /* hero-section */
 
-.hero-section 
-{
-  display: block;
+.hero-section {
+
 background-color: var(--primary-title);
   color: #ffffff;
 }
 
 .hero-container{
-
+      display: flex;
+        flex-direction: column;
+        align-items: center;
 }
 
 .hero-title {
@@ -198,7 +199,8 @@ background-color: var(--primary-title);
 }
 
 .hero-button {
-  
+  width: 169px;
+  height: 56px;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -206,6 +208,7 @@ background-color: var(--primary-title);
   background-color: var(--Primary-Brand);
   color: #ffffff;
   cursor: pointer;
+  border-radius: 4px;
 
 }
 
