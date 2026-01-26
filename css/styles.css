@@ -325,7 +325,9 @@ background-color: var(--primary-title);
 /* End Team */
 
 /* portfolio */
-.portfolio {}
+.portfolio {
+
+}
 
 .portfolio-title {
 
@@ -340,14 +342,14 @@ background-color: var(--primary-title);
 
 .portfolio-list {
   display: flex;
+  flex-wrap: wrap;
   gap: 24px;
-  margin-bottom: 48px;
-
+  padding: 0;
+  list-style: none;
 }
 
 .portfolio-list-item {
-  border: 1px solid #E7E9FC;
-
+  width: calc((100% - 48px) / 3);
 }
 
 
