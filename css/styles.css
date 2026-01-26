@@ -13,8 +13,8 @@
 
 body {
   font-family: "Roboto", sans-serif;
-  margin: 15px;
   background-color: #ffffff;
+  margin: 0;
   color: var(--primary-text);
 }
 
@@ -56,6 +56,7 @@ a {
 
 button {
   font-family: inherit;
+  border: none;
 }
 
 address {
@@ -67,7 +68,7 @@ address {
 }
 
 .container {
-  max-width: 1148px;
+  max-width: 1128px;
   margin: 0 auto;
   padding: 0 15px;
 
@@ -132,7 +133,10 @@ address {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
+  padding-top: 24px;
+  padding-bottom: 24px;
   padding-right: 40px;
+  
 
 }
 
@@ -142,11 +146,13 @@ address {
 }
 
 
-.address-link {}
+.address-link {
+
+}
 
 .address-list {
   display: flex;
-  margin-left: auto;
+  justify-content: end;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
@@ -209,6 +215,7 @@ background-color: var(--primary-title);
   color: #ffffff;
   cursor: pointer;
   border-radius: 4px;
+  
 
 }
 
@@ -294,7 +301,16 @@ background-color: var(--primary-title);
   background-color: #ffffff;
   width: 264px;
   height: 380px;
+  border-radius: 4px;
+}
 
+.team-list-item img {
+  display: block;
+}
+
+.content-team{
+ padding: 32px 16px;
+ 
 }
 
 .team-card-title {
@@ -305,7 +321,6 @@ background-color: var(--primary-title);
   letter-spacing: 0.02em;
   text-align: center;
   color: var(--primary-title);
-  padding-top: 32px;
   margin-bottom: 8px;
 
 }
@@ -317,7 +332,7 @@ background-color: var(--primary-title);
   line-height: 1.5;
   letter-spacing: 0.02em;
   text-align: center;
-  padding-bottom: 32px;
+ 
 
 
 }
@@ -346,10 +361,15 @@ background-color: var(--primary-title);
   gap: 24px;
   padding: 0;
   list-style: none;
+  
 }
 
 .portfolio-list-item {
   width: calc((100% - 48px) / 3);
+}
+
+.portfolio-content{
+padding: 32px 16px;
 }
 
 
@@ -359,7 +379,7 @@ background-color: var(--primary-title);
   line-height: 1.2;
   letter-spacing: 0.02em;
   text-align: left;
-  padding: 32px 0 8px 16px;
+  padding-bottom: 8px;
 }
 
 .portfolio-list-text {
@@ -368,8 +388,6 @@ background-color: var(--primary-title);
   line-height: 1.5;
   letter-spacing: 0.02em;
   text-align: left;
-  padding-bottom: 32px;
-  padding-left: 16px;
 }
 
 /* End Portfolio */
@@ -391,6 +409,7 @@ background-color: var(--primary-title);
 
 
 .footer {
+ padding:  100px 0;
   background-color: var(--primary-title);
 
 }
