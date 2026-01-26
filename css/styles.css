@@ -258,7 +258,7 @@ address {
 }
 
 .features-list-item {
-
+  width: 264px;
 }
 
 .features-list-title {
@@ -302,6 +302,7 @@ address {
 }
 
 .team-list-item {
+  width: 264px;
   background-color: #ffffff;
   border-radius: 0 0 4px 4px;
 }
